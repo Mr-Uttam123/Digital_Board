@@ -1,2 +1,2 @@
 # Digital_Board
-All codes is inside the my-new-branch
+All codes are inside the my-new-branch
